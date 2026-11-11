@@ -7,8 +7,8 @@ Wiki du projet de Gestion Dématérialisée des Conventions de Stage pour Établ
 Le projet a pour objectif de mettre en place une solution permettant de créer, gérer, suivre, valider et faire signer les conventions de stage de manière dématérialisée.
 
 ## Sommaire
-- [Objectifs](../../objectives)
-- [Fonctionnement](../../how-it-works)
+- [Objectifs](../objectives)
+- [Fonctionnement](../how-it-works)
 - [Utilisateurs](../../users)
 - [Solutions étudiées](../../studied-solutions)
 - [Architecture](../../architecture)
