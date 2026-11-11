@@ -11,7 +11,7 @@ Le projet a pour objectif de mettre en place une solution permettant de créer, 
 - [Fonctionnement](./how_it_works)
 - [Utilisateurs](./users)
 - [Solutions étudiées](./studied_solutions)
-- [Architecture](../../architecture)
+- [Architecture](./architecture)
 - [Technologies et outils](../../technologies-and-tools)
 - [Base de données](../../database)
 - [DocuSeal](../../docuseal)
