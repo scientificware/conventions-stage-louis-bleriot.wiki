@@ -12,7 +12,7 @@ Le projet a pour objectif de mettre en place une solution permettant de créer, 
 - [Utilisateurs](./users)
 - [Solutions étudiées](./studied_solutions)
 - [Architecture](./architecture)
-- [Technologies et outils](./technologies-and-tools)
+- [Technologies et outils](./technologies_and_tools)
 - [Base de données](./database)
 - [DocuSeal](./docuseal)
 - [Installation](./installation)
